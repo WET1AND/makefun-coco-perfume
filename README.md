@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/WET1AND/makefun-coco-perfume/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 [![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/WET1AND/makefun-coco-perfume/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
-A weighed 10% EDT recipe: 3.00g of the nine public notes in 27.00g perfumer's alcohol, base-to-top, 48-hour rest.
+20% extrait home recipe: 6.00g oils (nine public notes) in 24.00g perfumer's alcohol, 30.00g batch, macerated 14 days.
 
 ## Run it
 
